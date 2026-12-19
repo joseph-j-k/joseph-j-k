@@ -71,7 +71,7 @@
 
 <p align="center">
 
-<img src="./solo-ai-genie.gif" alt="Floating animated 3D AI genie with holographic energy rings" width="340">
+<img src="./transparent-ai-genie.gif" alt="Floating 3D AI genie on a transparent background" width="340">
 
 
 </p>
