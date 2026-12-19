@@ -53,11 +53,11 @@
  <img src="https://user-images.githubusercontent.com/95478989/198955082-6e78ebb5-e1e4-49f9-8d32-6e5af3984dcd.gif" />
 </h1>
 
-<img align="right" alt="GIF" height="170px" src="https://media.giphy.com/media/J5B1Y8QZnzXXbLQIBu/giphy.gif" />
+### Inside the Code - 3D Neural Network
 
-### Spotify Playing 🎧
-
-[![Spotify](https://novatorem.bgstatic.vercel.app/api/spotify)](https://open.spotify.com/user/31vl4dbfgjxbdy32lxhh533kd7yu)
+<p align="center">
+  <img src="./ai-neural-network.gif" alt="Animated 3D neural network with glowing connections" width="100%" />
+</p>
 
 
 <img
